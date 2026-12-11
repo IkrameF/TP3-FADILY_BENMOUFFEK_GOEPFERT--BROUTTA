@@ -42,4 +42,5 @@ _Les excuses sont toujours là car les données ne sont pas stockées dans le co
 
 ## Capture : fusion bloquée par la CI
 
-_À compléter._
+
+https://github.com/IkrameF/TP3-FADILY_BENMOUFFEK_GOEPFERT--BROUTTA/pull/3)
