@@ -7,12 +7,13 @@ TP3 Automatisation — BUT INFO 3. Suivez l'énoncé du TP.
 ## Équipe
 
 | Nom | Rôle |
-|---|---|
-| | |
+|Fadily|Proprietaire|
+|Benmouffek | Membre|
+|Goepfert-Broutta | Membre|
 
 ## Production
 
-URL : _à compléter_
+URL : https://github.com/IkrameF/TP3-FADILY_BENMOUFFEK_GOEPFERT--BROUTTA.git
 
 ## Lancer le projet en local
 
@@ -24,16 +25,20 @@ Pour chaque fonctionnalité : « conforme » ou « écart constaté » (décrive
 
 | Fonctionnalité | Local | Production |
 |---|---|---|
-| F1 — Lister les excuses | | |
-| F2 — Ajouter une excuse | | |
-| F3 — Voter | | |
-| F5 — Dégainer une excuse | | |
-| F6 — Filtrer par catégorie | | |
+| F1 — Lister les excuses | OK| |
+| F2 — Ajouter une excuse | OK| |
+| F3 — Voter | OK| |
+| F5 — Dégainer une excuse | OK| |
+| F6 — Filtrer par catégorie | OK| |
 | F7 — Point de santé | | |
 
 ## Réponses aux questions de la partie 1
 
-_À compléter._
+## 1
+_Les excuses sont toujours là car les données ne sont pas stockées dans le conteneur.
+
+## 2
+.env.local n'apparait pas dans git status car il est mis dans le gitignore, a la place env.example est commité car il sert d'exemple et ne contient pas de secret_
 
 ## Capture : fusion bloquée par la CI
 
