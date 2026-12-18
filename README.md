@@ -7,13 +7,20 @@ TP3 Automatisation — BUT INFO 3. Suivez l'énoncé du TP.
 ## Équipe
 
 | Nom | Rôle |
-|Fadily|Proprietaire|
-|Benmouffek | Membre|
-|Goepfert-Broutta | Membre|
+
+| Fadily | Proprietaire |
+
+| Benmouffek | Membre |
+
+| Goepfert-Broutta | Membre |
 
 ## Production
 
 URL : https://github.com/IkrameF/TP3-FADILY_BENMOUFFEK_GOEPFERT--BROUTTA.git
+
+Production (Vercel) : https://tp3automatisationfadilygoepfert-bro.vercel.app
+
+Point de santé : https://tp3automatisationfadilygoepfert-bro.vercel.app/api/health
 
 ## Lancer le projet en local
 
@@ -23,14 +30,14 @@ _À compléter : commandes Podman (volume, conteneur, scripts SQL), `.env.local`
 
 Pour chaque fonctionnalité : « conforme » ou « écart constaté » (décrivez l'écart).
 
-| Fonctionnalité | Local | Production |
-|---|---|---|
-| F1 — Lister les excuses | OK| |
-| F2 — Ajouter une excuse | OK| |
-| F3 — Voter | OK| |
-| F5 — Dégainer une excuse | OK| |
-| F6 — Filtrer par catégorie | OK| |
-| F7 — Point de santé | | |
+| Fonctionnalité           | Local | Production |
+|--------------------------|-------|------------|
+| F1 — Lister les excuses  | OK    | OK         |
+| F2 — Ajouter une excuse  | OK    | OK         |
+| F3 — Voter               | OK    | OK         |
+| F5 — Dégainer une excuse | OK    | OK         |
+| F6 — Filtrer par catégorie | OK    | OK         |
+| F7 — Point de santé      | OK    | OK         |
 
 ## Réponses aux questions de la partie 1
 
